@@ -1,0 +1,4 @@
+version=2.1
+url=https://raw.githubusercontent.com/egorzarmenskih-commits/kmacro/main/Kmacro.exe
+sha256=db84d573f2afff274f5efef9a5bdb61120cd02a342991ca18c356c4abba33a15
+sig=tRyiZc0YYBBclqResGeoIdrwVJFdJaGbl5vs5uPg7Fo=
